@@ -1,0 +1,28 @@
+{
+  "name": "Reel to Recipe",
+  "short_name": "Reel2Recipe",
+  "description": "Turn Instagram Reels, Facebook Reels, and online recipe links into organized, scalable recipes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#110e0f",
+  "theme_color": "#110e0f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
